@@ -5,8 +5,10 @@ build-backend = "hatchling.build"
 [project]
 name = "bindofell"
 version = "0.1.0"
-description = "Versioned metadata contracts for reproducible semantic data binding"
+description = "Open research on finding the right database column for a business term"
 readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "bm25s[indexing]==0.3.13",
